@@ -1,0 +1,44 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/global.css";
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content={description} />
+		<meta name="theme-color" content="#f5f1e8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>{title}</title>
+		<script is:inline>
+			try {
+				const saved = localStorage.getItem("guimaras-theme");
+				const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+				if (saved === "dark" || (!saved && systemDark)) document.documentElement.classList.add("dark");
+			} catch (error) {
+				console.warn("Could not read the saved color theme.", error);
+			}
+		</script>
+	</head>
+	<body>
+		<a class="skip-link" href="#main-content">Skip to content</a>
+		<div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+		<Header />
+		<main id="main-content"><slot /></main>
+		<Footer />
+		<script>
+			import "../scripts/theme.js";
+			import "../scripts/animations.js";
+		</script>
+	</body>
+</html>
