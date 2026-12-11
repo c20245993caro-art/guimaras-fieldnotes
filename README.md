@@ -52,3 +52,7 @@ Travel details and festival dates can change. Verify boat services, access, fees
 - Taklong Island — Iloilo Wanderer, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Beach_and_islands_of_Taklong_Island_Guimaras.jpg)
 - Alubihod beach at Raymen Beach Resort — paulshaffner, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:GuimarasBeach.jpg)
 - San Lorenzo Wind Farm — A.C.T. Alejandre, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:San_Lorenzo_Wind_Farm.jpg)
+- Manggahan Festival — FroyR, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Manggahan_Festival.jpg)
+- Pagtaltal sa Balaan Bukid — Rauxilian, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Pagtaltal_sa_Balaan_Bukid.jpg)
+- Balaan Bukid — Tony Castley, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Balaan_Bukid,_Guimaras.jpg)
+- Kasadyahan Manggahan Festival — Ranieljosecastaneda, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Kasadyahan_Manggahan_Festival_of_Guimaras.jpg)

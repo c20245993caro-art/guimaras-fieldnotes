@@ -6,6 +6,12 @@ interface Props {
 		place: string;
 		description: string;
 		kind: string;
+		image: string;
+		imageAlt: string;
+		imageCredit: string;
+		imageSource: string;
+		imageLicense: string;
+		imageLicenseUrl: string;
 		number: string;
 	};
 }
@@ -15,6 +21,13 @@ const { festival } = Astro.props;
 
 <article class="festival-card reveal">
 	<div class="festival-card-top"><span class="festival-number">{festival.number}</span><span class="festival-kind">{festival.kind}</span></div>
+	<figure class="festival-image">
+		<img src={festival.image} alt={festival.imageAlt} loading="lazy" />
+		<figcaption>
+			<a href={festival.imageSource} target="_blank" rel="noreferrer">Photo: {festival.imageCredit}</a>
+			<a href={festival.imageLicenseUrl} target="_blank" rel="noreferrer">{festival.imageLicense}</a>
+		</figcaption>
+	</figure>
 	<div class="festival-card-body">
 		<p class="festival-season">{festival.season}<span>·</span>{festival.place}</p>
 		<h3>{festival.name}</h3>
