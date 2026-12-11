@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import LandmarkCard from "../components/LandmarkCard.astro";
+import { landmarks } from "../data/landmarks.js";
+---
+
+<BaseLayout title="Places & Landmarks — Guimaras Fieldnotes" description="Explore Guimaras heritage sites, coastal landmarks, marine sanctuaries, and island landscapes.">
+	<PageHeader eyebrow="FIELD GUIDE · PLACES" title="The island," accent="in landmarks." description="Old stone, open water, quiet sanctuaries, and the spaces in between. Six places to begin your own map." number="01" />
+	<section class="catalog-section">
+		<div class="catalog-intro reveal"><p><span>06 PLACES / 01 ISLAND</span>Take your time between stops. Roads are part of the story, and the best views don’t always have a sign.</p><a class="text-link" href="/visit">Getting around Guimaras <span>↗</span></a></div>
+		<div class="landmark-grid">
+			{landmarks.map((landmark) => <LandmarkCard landmark={landmark} />)}
+		</div>
+		<p class="image-credit">Place imagery is illustrative. Confirm access, local conditions, and site guidance before traveling.</p>
+	</section>
+</BaseLayout>

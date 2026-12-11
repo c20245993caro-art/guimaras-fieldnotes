@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import Section from "../components/Section.astro";
+import FestivalCard from "../components/FestivalCard.astro";
+import { festivals } from "../data/festivals.js";
+---
+
+<BaseLayout title="Festivals & Traditions — Guimaras Fieldnotes" description="A respectful guide to Manggahan, Pagtaltal sa Balaan Bukid, pilgrimage, and community celebrations in Guimaras.">
+	<PageHeader eyebrow="FIELD GUIDE · TRADITIONS" title="Come for the" accent="gathering." description="Harvest, faith, and the generous habit of making room at the table. A calendar of traditions, held by the communities who live them." number="02" />
+	<section class="catalog-section festival-catalog">
+		<div class="festival-intro reveal"><span class="calendar-mark" aria-hidden="true">✳</span><div><p class="eyebrow"><span class="eyebrow-dot"></span>THE ISLAND CALENDAR</p><h2>Traditions have<br />their own timing.</h2></div><p>Dates and public events can change from year to year. Check with local tourism offices before planning around a festival.</p></div>
+		<div class="festival-grid">
+			{festivals.map((festival) => <FestivalCard festival={festival} />)}
+		</div>
+	</section>
+	<Section id="etiquette" class="etiquette-section" eyebrow="A NOTE ON BEING A GUEST" title="Good visits begin with respect." description="A few small gestures make more room for the people, places, and traditions that make Guimaras what it is.">
+		<div class="etiquette-grid">
+			<article class="etiquette-item reveal"><span>01</span><h3>Ask before you photograph.</h3><p>People and ceremonies aren’t scenery. A smile and a question are always a good start.</p></article>
+			<article class="etiquette-item reveal"><span>02</span><h3>Dress for sacred spaces.</h3><p>Cover shoulders and knees at shrines and religious events; follow guidance from local hosts.</p></article>
+			<article class="etiquette-item reveal"><span>03</span><h3>Leave the coast as you found it.</h3><p>Pack out what you bring in, keep to marked paths, and choose reef-safe practices on the water.</p></article>
+			<article class="etiquette-item reveal"><span>04</span><h3>Let locals set the pace.</h3><p>Ask permission before joining a procession or performance. Be patient with island-time schedules.</p></article>
+		</div>
+		<p class="season-note">Schedules are indicative, not official. Confirm current dates and visitor arrangements with the municipality or provincial tourism office.</p>
+	</Section>
+</BaseLayout>

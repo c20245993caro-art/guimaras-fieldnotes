@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import ContactForm from "../components/ContactForm.astro";
+---
+
+<BaseLayout title="Plan Your Visit — Guimaras Fieldnotes" description="Practical visitor notes for getting to Guimaras, choosing your season, and planning a considerate island visit.">
+	<PageHeader eyebrow="FIELD GUIDE · THE PRACTICALS" title="A few things" accent="before you go." description="The useful details, gathered in one place. Island schedules can shift—check locally before you set out." number="03" />
+	<section class="visit-section">
+		<div class="visit-intro reveal"><p class="eyebrow"><span class="eyebrow-dot"></span>ARRIVE WITH A LITTLE ROOM</p><p>Guimaras is close to Iloilo, but the crossing is part of the journey. Keep your plans flexible, bring cash for small purchases, and ask locals when in doubt.</p></div>
+		<div class="visit-grid">
+			<article class="visit-card reveal"><span class="visit-icon" aria-hidden="true">↗</span><p class="eyebrow">GETTING HERE</p><h2>Cross the strait.</h2><p>From Iloilo City, head to Ortiz Wharf for passenger boats to Jordan Wharf. Ro-Ro ferries also run from Iloilo’s Parola Wharf to San Lorenzo. Schedules, fares, and crossings can vary—confirm on the day.</p><span class="visit-card-foot">ILOILO CITY → GUIMARAS</span></article>
+			<article class="visit-card visit-card-accent reveal"><span class="visit-icon" aria-hidden="true">☼</span><p class="eyebrow">WHEN TO COME</p><h2>Follow the season.</h2><p>May brings Manggahan and the mango harvest. December to May is generally drier; June to November tends to bring more rain. Weather shifts year to year, so check the forecast.</p><span class="visit-card-foot">MAY FOR MANGGAHAN · ALL YEAR FOR THE SEA</span></article>
+			<article class="visit-card reveal"><span class="visit-icon" aria-hidden="true">⌂</span><p class="eyebrow">LOCAL TOURISM DESK</p><h2>Ask the people here.</h2><p>Tourism desks generally follow weekday public-office hours; confirm current availability, event dates, and local advisories before visiting. Office schedules may change on holidays.</p><a class="visit-card-foot text-link" href="https://guimaras.gov.ph/" target="_blank" rel="noreferrer">PROVINCIAL GOVERNMENT WEBSITE ↗</a></article>
+		</div>
+		<p class="visit-disclaimer">Travel information is a starting point, not a live schedule. Please verify routes, opening access, fees, weather, and office hours directly before travel.</p>
+	</section>
+	<section class="contact-section"><ContactForm /></section>
+</BaseLayout>
