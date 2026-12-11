@@ -1,0 +1,23 @@
+---
+interface Props {
+	eyebrow: string;
+	title: string;
+	accent: string;
+	description: string;
+	number: string;
+}
+
+const { eyebrow, title, accent, description, number } = Astro.props;
+---
+
+<section class="page-hero" data-page-hero>
+	<div class="page-hero-inner">
+		<div class="page-hero-copy">
+			<p class="eyebrow"><span class="eyebrow-dot"></span>{eyebrow}</p>
+			<h1>{title}<br /><em>{accent}</em></h1>
+			<p class="page-hero-description">{description}</p>
+		</div>
+		<div class="page-hero-index" aria-hidden="true"><span>FIELD GUIDE</span><strong>{number}</strong><i>°</i></div>
+	</div>
+	<div class="page-hero-rule"><span>ISLAND TIME, UNHURRIED</span><span>GUIMARAS · PHILIPPINES</span></div>
+</section>

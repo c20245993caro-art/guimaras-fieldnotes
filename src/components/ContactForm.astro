@@ -1,0 +1,20 @@
+<form class="contact-form reveal" data-contact-form>
+	<div class="form-intro">
+		<p class="eyebrow"><span class="eyebrow-dot"></span>THE ISLAND DESK</p>
+		<h2>Tell us what<br />brings you here.</h2>
+		<p>Ask about routes, seasons, or local customs. We’ll help you find your footing.</p>
+	</div>
+	<div class="form-fields">
+		<label>Your name<input name="name" autocomplete="name" placeholder="How should we address you?" required /></label>
+		<label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></label>
+		<label>What are you curious about?
+			<select name="topic" required>
+				<option value="" disabled selected>Choose a topic</option>
+				<option>Getting here</option><option>Heritage & landmarks</option><option>Festivals & events</option><option>Something else</option>
+			</select>
+		</label>
+		<label>Your note<textarea name="message" rows="3" placeholder="A little context helps us point you in the right direction." required></textarea></label>
+		<button class="button button-dark" type="submit">Prepare an email <span aria-hidden="true">↗</span></button>
+		<p class="form-note" data-form-note role="status">Opens a draft in your email app. Add the tourism office as recipient before sending.</p>
+	</div>
+</form>

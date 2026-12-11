@@ -1,0 +1,29 @@
+---
+interface Props {
+	landmark: {
+		name: string;
+		type: string;
+		town: string;
+		description: string;
+		image: string;
+		imageAlt: string;
+		number: string;
+	};
+	featured?: boolean;
+}
+
+const { landmark, featured = false } = Astro.props;
+---
+
+<article class:list={["landmark-card", "reveal", { "landmark-card-featured": featured }]}>
+	<a class="landmark-image-wrap" href="/visit" aria-label={`Plan a visit to ${landmark.name}`}>
+		<img src={landmark.image} alt={landmark.imageAlt} loading="lazy" />
+		<span class="card-number">{landmark.number}</span>
+		<span class="card-arrow" aria-hidden="true">↗</span>
+	</a>
+	<div class="landmark-info">
+		<div class="card-meta"><span>{landmark.type}</span><span>{landmark.town}</span></div>
+		<h3>{landmark.name}</h3>
+		<p>{landmark.description}</p>
+	</div>
+</article>
