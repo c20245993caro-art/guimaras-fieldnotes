@@ -7,6 +7,10 @@ interface Props {
 		description: string;
 		image: string;
 		imageAlt: string;
+		imageCredit: string;
+		imageSource: string;
+		imageLicense: string;
+		imageLicenseUrl: string;
 		number: string;
 	};
 	featured?: boolean;
@@ -25,5 +29,9 @@ const { landmark, featured = false } = Astro.props;
 		<div class="card-meta"><span>{landmark.type}</span><span>{landmark.town}</span></div>
 		<h3>{landmark.name}</h3>
 		<p>{landmark.description}</p>
+		<p class="photo-credit">
+			Photo: <a href={landmark.imageSource} target="_blank" rel="noreferrer">{landmark.imageCredit}</a>
+			· <a href={landmark.imageLicenseUrl} target="_blank" rel="noreferrer">{landmark.imageLicense}</a>
+		</p>
 	</div>
 </article>

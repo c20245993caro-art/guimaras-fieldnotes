@@ -97,6 +97,7 @@ button { color: inherit; }
 .home-image-frame::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(12, 31, 26, 0.5)); content: ""; }
 .home-image-frame img { height: 100%; object-fit: cover; filter: saturate(0.78); }
 .image-label { position: absolute; z-index: 1; right: 1.1rem; bottom: 1rem; left: 1.1rem; display: flex; justify-content: space-between; color: white; font-family: "DM Mono", monospace; font-size: 0.55rem; letter-spacing: 0.1em; }
+.image-label a { border-bottom: 1px solid rgba(255,255,255,0.65); }
 .hero-sun-stamp { position: absolute; z-index: 2; top: 7%; left: -3.2rem; display: grid; width: 112px; height: 112px; place-items: center; border-radius: 50%; background: var(--mango); color: #1b2b26; text-align: center; transform: rotate(-10deg); }
 .hero-sun-stamp span { font-family: "DM Mono", monospace; font-size: 0.62rem; letter-spacing: 0.12em; line-height: 1.5; }
 .hero-sun-stamp i { position: absolute; right: -9px; bottom: 2px; font-size: 2rem; font-style: normal; }
@@ -134,6 +135,8 @@ button { color: inherit; }
 .card-meta { display: flex; justify-content: space-between; color: var(--ink-soft); font-family: "DM Mono", monospace; font-size: 0.56rem; letter-spacing: 0.09em; text-transform: uppercase; }
 .landmark-info h3 { margin: 0.5rem 0 0.35rem; font-family: "Playfair Display", serif; font-size: clamp(1.35rem, 2vw, 1.8rem); font-weight: 500; }
 .landmark-info p { max-width: 440px; margin: 0; color: var(--ink-soft); font-size: 0.8rem; line-height: 1.75; }
+.landmark-info .photo-credit { margin-top: 0.65rem; color: var(--ink-soft); font-family: "DM Mono", monospace; font-size: 0.53rem; letter-spacing: 0.03em; }
+.photo-credit a { text-decoration: underline; text-underline-offset: 2px; }
 .home-festival-note { display: grid; margin-top: 7rem; padding: 3.5rem; grid-template-columns: 0.85fr 1.1fr auto; align-items: center; gap: 2rem; background: var(--paper-deep); }
 .home-festival-note h3 { margin: 0; font-size: clamp(2.2rem, 4vw, 3.7rem); font-weight: 500; letter-spacing: -0.07em; line-height: 1.02; }
 .home-festival-note .festival-card { min-height: 260px; background: var(--paper); }

@@ -33,6 +33,7 @@ npm run preview
 - GSAP and ScrollTrigger provide the home intro, inner-page reveals, scroll reveals, and reading progress indicator
 - The theme toggle saves the preference in `localStorage`; animations are disabled when reduced motion is requested
 - The visitor form validates required fields in the browser and prepares an email draft. It does not transmit messages; add the tourism office recipient in the email app before sending.
+- Guimaras photographs are stored in `public/images/`; on-page credits link to the Wikimedia Commons source and license.
 
 ## Deployment
 
@@ -40,4 +41,14 @@ The site builds as static output and can be deployed to Vercel by importing the 
 
 ## Editorial notes
 
-Travel details and festival dates can change. Verify boat services, access, fees, weather, event dates, and tourism office hours with local authorities before traveling. The current Unsplash imagery is illustrative rather than documentary photography of the listed sites.
+Travel details and festival dates can change. Verify boat services, access, fees, weather, event dates, and tourism office hours with local authorities before traveling.
+
+## Photo credits
+
+- Guimaras Strait sunset — Arian Zwegers, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:Guimaras,_sunset_from_bangka_to_Iloilo.jpg)
+- Roca Encantada — Rabosajr, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:La_Roca_Encantada,_Buenavista,_Guimaras.jpg)
+- Guisi Lighthouse — Jaysome95, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:GuisiWatchTower1.jpg)
+- Trappist Monastery — Iloilo Wanderer, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Church_at_Trappist_Monastery_Guimaras.jpg)
+- Taklong Island — Iloilo Wanderer, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Beach_and_islands_of_Taklong_Island_Guimaras.jpg)
+- Alubihod beach at Raymen Beach Resort — paulshaffner, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [source](https://commons.wikimedia.org/wiki/File:GuimarasBeach.jpg)
+- San Lorenzo Wind Farm — A.C.T. Alejandre, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:San_Lorenzo_Wind_Farm.jpg)
