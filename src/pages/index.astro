@@ -1,16 +1,64 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/Section.astro";
+import LandmarkCard from "../components/LandmarkCard.astro";
+import FestivalCard from "../components/FestivalCard.astro";
+import { landmarks } from "../data/landmarks.js";
+import { festivals } from "../data/festivals.js";
+
+const featuredPlaces = landmarks.slice(0, 3);
+const featuredFestivals = festivals.slice(0, 1);
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Guimaras Fieldnotes — Island Heritage & Festival Guide" description="A thoughtful field guide to the heritage, coastlines, and living traditions of Guimaras Island, Philippines.">
+	<section class="home-hero" data-home-hero>
+		<div class="home-hero-copy" data-home-copy>
+			<p class="eyebrow"><span class="eyebrow-dot"></span>WESTERN VISAYAS · PHILIPPINES</p>
+			<h1>Come for the<br /><em>mangoes.</em><br />Stay for the <span>island.</span></h1>
+			<p class="home-hero-lede">A field guide to Guimaras: where old stone meets salt air, and the sweetest stories are shared slowly.</p>
+			<a class="button button-dark" href="/landmarks">Wander the island <span aria-hidden="true">↗</span></a>
+			<div class="hero-caption"><span>10°35′ N · 122°35′ E</span><span>ISLAND NO. 006</span></div>
+		</div>
+		<div class="home-hero-visual">
+			<div class="home-image-frame" data-home-image>
+				<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=90" alt="Sunlit tropical coastline framed by soft waves" fetchpriority="high" />
+				<div class="image-label"><span>THE STRAIT AT FIRST LIGHT</span><span>01 / 04</span></div>
+			</div>
+			<div class="hero-sun-stamp" data-home-stamp aria-hidden="true"><span>ISLAND<br />TIME</span><i>✳</i></div>
+			<div class="vertical-note" aria-hidden="true">A SMALL ISLAND WITH A LONG MEMORY</div>
+		</div>
+		<div class="hero-bottom-note"><span>SCROLL TO WANDER</span><span class="down-arrow">↓</span><span>FIELD NOTES · 2026</span></div>
+	</section>
+
+	<Section id="about" eyebrow="A LITTLE CONTEXT" title="An island best read slowly." description="Just across the Iloilo Strait, Guimaras moves to the pace of ferry crossings, roadside mango stands, and stories told in the shade.">
+		<div class="overview-grid reveal">
+			<p class="overview-lead">Guimaras is more than its famous fruit. It is a chain of coastal barangays, old pilgrimage paths, working farms, and communities whose welcome is part of the landscape.</p>
+			<div class="overview-aside">
+				<p>Come with curiosity. Leave room in the day for the long way around, a local recommendation, and the view that wasn’t on your map.</p>
+				<a class="text-link" href="/visit">A few things to know before you go <span>↗</span></a>
+			</div>
+			<div class="island-facts">
+				<div><strong>05</strong><span>Municipalities</span></div>
+				<div><strong>~15</strong><span>Ferry minutes*</span></div>
+				<div><strong>∞</strong><span>Ways to wander</span></div>
+				<p>*Approximate passenger-boat crossing from Iloilo City; services and schedules vary.</p>
+			</div>
+		</div>
+	</Section>
+
+	<Section id="highlights" eyebrow="THREE GOOD FIRST STOPS" title="A place, a story, a season." description="A small handful of island signatures to help you start finding your own route.">
+		<div class="landmark-grid landmark-grid-featured">
+			{featuredPlaces.map((landmark, index) => <LandmarkCard landmark={landmark} featured={index === 0} />)}
+		</div>
+		<div class="home-festival-note">
+			<div><p class="eyebrow"><span class="eyebrow-dot"></span>WHEN THE ISLAND GATHERS</p><h3>May tastes like<br /><em>Manggahan.</em></h3></div>
+			{featuredFestivals.map((festival) => <FestivalCard festival={festival} />)}
+			<a class="text-link" href="/festivals">Follow the island calendar <span>↗</span></a>
+		</div>
+	</Section>
+
+	<section class="explore-cta">
+		<div class="explore-cta-inner reveal"><p class="eyebrow"><span class="eyebrow-dot"></span>YOUR ISLAND, YOUR PACE</p><h2>There’s more<br />than one way <em>in.</em></h2><p>Trace the coast, meet the traditions, or start with the practical details. The island is happy to meet you where you are.</p><div class="explore-links"><a href="/landmarks">01 <span>Places & landmarks</span><b>↗</b></a><a href="/festivals">02 <span>Festivals & traditions</span><b>↗</b></a><a href="/visit">03 <span>Plan your visit</span><b>↗</b></a></div></div>
+		<div class="explore-graphic" aria-hidden="true"><span>G</span><i>✳</i><small>ISLAND FIELDNOTES<br />PHILIPPINES</small></div>
+	</section>
+</BaseLayout>
